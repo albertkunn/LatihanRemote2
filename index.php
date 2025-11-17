@@ -6,6 +6,11 @@
     <title>Halaman Web Sederhana</title>
 </head>
 <body>
-    <h1>Hello World!</h1>
+    <h1>
+        <?php
+            echo "Hello World dari PHP!";
+        ?>
+    </h1>
+    <p>Ini adalah hasil eksekusi kode PHP di dalam halaman HTML.</p>
 </body>
 </html>
